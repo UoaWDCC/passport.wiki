@@ -1,4 +1,4 @@
-## Stack
+## Stack 📔
 MERN stack (MongoDb, Express, React, Node.js)
 * MongoDB tutorial: https://www.mongodb.com/docs/manual/tutorial/getting-started/ 
 * Express tutorial: https://www.tutorialspoint.com/expressjs/expressjs_overview.htm 
@@ -10,7 +10,7 @@ Background knowledge:
 * CSS : https://www.w3schools.com/css/default.asp
 * Javascript : https://www.w3schools.com/js/default.asp 
 
-## Testing 
+## Testing 🧪
 Postman - API testing
 * https://www.postman.com/api-platform/api-testing/
 * https://learning.postman.com/docs/getting-started/first-steps/overview/
@@ -18,5 +18,5 @@ Postman - API testing
 Jest - Javascript functionality testing
 * https://jestjs.io/docs/getting-started 
 
-## Deployment
+## Deployment 🕸️
 *deployed by WDCC Tech Executives
