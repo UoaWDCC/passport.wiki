@@ -1,7 +1,9 @@
 ## Setup/ Installation
-MongoDB Community edition https://www.mongodb.com/docs/manual/administration/install-community/ (+ npm install mongodb)
-MongoDB Shell https://www.mongodb.com/try/download/shell 
-Mongoose (npm install mongoose)
+
+### Database
+* MongoDB Community edition https://www.mongodb.com/docs/manual/administration/install-community/ (+ npm install mongodb)
+* MongoDB Shell https://www.mongodb.com/try/download/shell 
+* Mongoose (npm install mongoose)
 
 ## Stack 📔
 
