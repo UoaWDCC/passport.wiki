@@ -27,3 +27,9 @@ Here's the dream team that brought this project to life!
 8. Justin (Dev)
 9. Rithvik (Dev)
 10. Nancy (Dev)
+
+## Setup/ Installation 💻
+1. npm install
+2. npm install --global yarn 
+3. yarn add vite --dev
+4. yarn run dev
