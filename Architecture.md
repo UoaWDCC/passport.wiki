@@ -25,6 +25,11 @@ MongoDB
 Javascript
 * 'node.js': JavaScript runtime environment that allows users to run JavaScript code on the server-side
 
+Connecting the React app to the MongoDB database/ collections:
+* Official guide: https://www.mongodb.com/languages/mern-stack-tutorial 
+* Search queries: https://www.mongodb.com/docs/atlas/atlas-search/searching/ 
+* CRUD operations: https://www.mongodb.com/docs/manual/crud/
+
 ### Full-stack setup 🖥️
 Guide https://medium.com/@kaklotarrahul79/step-by-step-guide-connecting-mongodb-with-react-js-for-seamless-full-stack-development-db51c34da282 
 
