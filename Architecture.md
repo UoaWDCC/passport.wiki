@@ -30,8 +30,8 @@ Connecting the React app to the MongoDB database/ collections:
 * Search queries: https://www.mongodb.com/docs/atlas/atlas-search/searching/ 
 * CRUD operations: https://www.mongodb.com/docs/manual/crud/
 
-### Full-stack setup 🖥️
-Guide https://medium.com/@kaklotarrahul79/step-by-step-guide-connecting-mongodb-with-react-js-for-seamless-full-stack-development-db51c34da282 
+### Cloud storage ☁️
+AWS S3 Buckets: stores stamp images for every event
 
 
 ## Repo
