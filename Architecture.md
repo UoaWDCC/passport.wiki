@@ -32,6 +32,7 @@ Connecting the React app to the MongoDB database/ collections:
 
 ### Cloud storage ☁️
 AWS S3 Buckets: stores stamp images for every event
+https://www.mongodb.com/community/forums/t/connect-aws-s3-bucket-to-atlas-app-services-tutorial/221657/1
 
 
 ## Repo
