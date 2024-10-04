@@ -45,12 +45,7 @@ This file manages API routes for handling various operations related to events i
 7. Axios:
    * A promise-based HTTP client used to make external HTTP requests (though not used explicitly in this file).
 8. Mongoose:
-
    * Mongoose is imported for working with MongoDB, particularly for validating Object IDs and updating user attendance.
-### Middleware:
-**Multer with S3:**
-   * Handles file uploads to an AWS S3 bucket, where files are uploaded with the public-read ACL, allowing public access to the files once uploaded.
-   * This API setup ensures seamless integration between MongoDB for event storage, AWS S3 for file uploads, and external services like qrserver.com for QR code generation.
 
 ### Javascript
 * 'express.js': handle HTTP requests and routing 
