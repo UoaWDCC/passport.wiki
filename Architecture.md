@@ -11,9 +11,9 @@ React
 * Tailwind CSS: convenient styling
   * https://tailwindcss.com/docs/installation 
 
-### API Communication 💬
+## API Communication 💬
 
-## Api.ts
+### Api.ts
 ### File Overview
 This file manages API routes for handling various operations related to events in a MongoDB-based application. The core functionality revolves around event creation, fetching event details, checking event status, and user attendance for events. It also integrates with AWS S3 for file uploads, specifically for uploading images related to events.
 
@@ -40,7 +40,8 @@ This file manages API routes for handling various operations related to events i
 5. AWS SDK (@aws-sdk/client-s3):
    * Utilized to create an S3 client for uploading files (images) to an S3 bucket.
 6. Multer:
-   * A middleware for handling multipart/form-data for file uploads. Here, it's used with multer-s3 to upload files directly to AWS S3.
+   * Multer is used in this project to handle the multipart form-data for event image uploads. The multer.memoryStorage() option is configured to temporarily store images (e.g., QR codes and event stamps) in memory. 
+   * These files are then processed and uploaded to AWS S3 for permanent storage. In some parts of the project, multer-s3 is also used to directly upload images to the S3 bucket, streamlining the upload process and reducing memory overhead on the server.
 7. Axios:
    * A promise-based HTTP client used to make external HTTP requests (though not used explicitly in this file).
 8. Mongoose:
@@ -60,7 +61,7 @@ This file manages API routes for handling various operations related to events i
 
 ***
 
-### Back-end/ Server-side 🗃️
+## Back-end/ Server-side 🗃️
 MongoDB
 * 'mongoose' package: allows app to interact with MongoDB from Node.js
 Javascript
@@ -73,7 +74,7 @@ Connecting the React app to the MongoDB database/ collections:
 
 ***
 
-### Cloud storage ☁️
+## Cloud storage ☁️
 AWS S3 Buckets: stores stamp images for every event
 https://www.mongodb.com/community/forums/t/connect-aws-s3-bucket-to-atlas-app-services-tutorial/221657/1
 
