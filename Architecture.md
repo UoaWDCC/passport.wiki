@@ -51,12 +51,14 @@ This file manages API routes for handling various operations related to events i
    * Handles file uploads to an AWS S3 bucket, where files are uploaded with the public-read ACL, allowing public access to the files once uploaded.
    * This API setup ensures seamless integration between MongoDB for event storage, AWS S3 for file uploads, and external services like qrserver.com for QR code generation.
 
-Javascript
+### Javascript
 * 'express.js': handle HTTP requests and routing 
 * 'axios' package: allows users to make HTTP requests from both the browser and Node.js environments
   * GET requests to fetch data from your backend API
   * POST requests to send data to your backend API
 * API route collection: created by devs to interact with MongoDB collection
+
+***
 
 ### Back-end/ Server-side 🗃️
 MongoDB
@@ -69,10 +71,13 @@ Connecting the React app to the MongoDB database/ collections:
 * Search queries: https://www.mongodb.com/docs/atlas/atlas-search/searching/ 
 * CRUD operations: https://www.mongodb.com/docs/manual/crud/
 
+***
+
 ### Cloud storage ☁️
 AWS S3 Buckets: stores stamp images for every event
 https://www.mongodb.com/community/forums/t/connect-aws-s3-bucket-to-atlas-app-services-tutorial/221657/1
 
+***
 
 ## Repo
 https://github.com/UoaWDCC/passport 
