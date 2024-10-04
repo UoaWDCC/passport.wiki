@@ -61,6 +61,18 @@ This file manages API routes for handling various operations related to events i
 
 ***
 
+## Multer for File Uploads
+In this project, Multer is used to handle multipart form-data, which is typically required for file uploads. Specifically, we use the multer.memoryStorage() option, which temporarily stores uploaded files (such as event-related QR codes and stamps) in the server's memory. After the files are received, they are processed and uploaded to an AWS S3 bucket for long-term storage. This approach provides flexibility for working with the files before they are uploaded to S3, allowing for validation or transformation if needed.
+
+***
+
+## AWS S3 Client Setup and Usage
+The S3 Client is configured using AWS credentials (AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY) and the region (AWS_REGION) sourced from environment variables. This client enables the project to interact with AWS S3 to upload, retrieve, or manage images associated with events. When a file is uploaded, a unique key is generated (typically based on the event ID and the current timestamp), ensuring that each file is uniquely identified in the S3 bucket.
+
+The client makes use of AWS SDK commands like PutObjectCommand to upload images to the bucket. Once the files are successfully uploaded, the S3 keys or URLs are returned, allowing them to be accessed or used within the application.
+
+***
+
 ## Back-end/ Server-side 🗃️
 MongoDB
 * 'mongoose' package: allows app to interact with MongoDB from Node.js
