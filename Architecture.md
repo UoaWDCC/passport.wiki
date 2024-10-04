@@ -11,6 +11,39 @@ React
 * Tailwind CSS: convenient styling
   * https://tailwindcss.com/docs/installation 
 
+## Interactions Between User and Prize Models
+### Redeeming Prizes:
+
+   * The Prize model interacts closely with the User model when users redeem their stamps for prizes. Specifically, when a user attempts to.   redeem a prize, the system checks if they have enough stamps by comparing the number of stamps they have (stored in eventList in the User model) to the number of prizes they've already redeemed.
+   * In the /redeem-prize/:accessToken route, the code verifies that the user has earned enough stamps (5 stamps per prize) before allowing them to redeem a prize. If the user has already redeemed a prize, it returns an error.
+Once the prize is validated, a new entry is created in the Prize collection associated with the user's ID (userId), which logs the redemption event and details like the user’s name and email.
+### Tracking Prize Redemption:
+   * The redeemed field in the Prize model indicates whether a prize has been redeemed. Users can retrieve details about their redeemed prizes via the /redeemed-prizes/:accessToken route, where the system queries the Prize model for all redeemed prizes (redeemed: true) tied to the user’s userId.
+   * The system checks the number of redeemed prizes to determine whether a user is eligible to redeem more based on their accumulated stamps.
+
+### External Dependencies: totalStampsCalc Pipeline
+   * The totalStampsCalc function, used in the /total-stamps/:accessToken route, is an external dependency that calculates the total number of stamps a user has accumulated.
+   * This function takes the user's access token as input, queries their activity (likely from the eventList field in the User model), and returns the total number of stamps.
+   * The result is important for features like prize redemption, where the system needs to check if a user has enough stamps to redeem a prize.
+### Summary of Key Interactions:
+   * The User and Prize models work together to track a user’s participation in events and the rewards they can redeem based on their participation.
+   * The totalStampsCalc pipeline calculates the user's total stamps and is used to facilitate prize redemption by verifying eligibility.
+   * The system ensures integrity by preventing users from redeeming prizes they have not earned or if they have already redeemed the maximum number of allowed prizes.
+
+
+## Prize.ts Overview
+This file manages prize creation, retrieval, updates, and deletion within the application. It defines a set of API routes that allow for the handling of prize-related operations. These operations include creating new prizes, retrieving all prizes (or only non-redeemed ones), fetching individual prizes by their ID, updating prize details, marking a prize as redeemed, and deleting prizes.
+
+### Main Operations:
+1. Create a Prize: Allows for the creation of a new prize with details such as the user ID, redeemed status, and redemption time.
+2. Retrieve Non-Redeemed Prizes: Fetches all prizes that have not yet been redeemed.
+3. Retrieve All Prizes: Fetches all prizes, regardless of their redeemed status.
+4. Retrieve Prize by ID: Fetches a single prize based on its unique ID.
+5. Update Prize Details: Updates the name, description, and value of a specific prize.
+6. Mark Prize as Redeemed: Updates the redemption status and time for a specific prize.
+7. Delete Prize: Deletes a prize from the database based on its ID.
+This file ensures the necessary CRUD (Create, Read, Update, Delete) operations for managing prizes, making it easier to track and update the status of rewards within the system.
+
 ## API Communication 💬
 
 ### Api.ts
